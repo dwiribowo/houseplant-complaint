@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "You named me Gerald, then lovingly watered the plastic plant beside me "
-    "for a month while I wilted in plain sight; it has since sent condolences."
+    "You named me Gerald, watered the plastic fern beside me for a month, "
+    "and called my wilting 'dramatic'; it has sent condolences and custody papers."
 )
 
 
